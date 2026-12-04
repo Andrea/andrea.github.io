@@ -13,7 +13,7 @@ permalink: /speaking/
 
 ### YOW! Brisbane 2026
 December 7, 2026 -  Brisbane, Australia 🇦🇺 
-* Residuality: Real World Comparative Case Studies  [Slides & Resources](({% post_url 2026-05-22-residuality-case-study-talk %}))  - [Conference site](https://yowcon.com/brisbane-2026/speakers/4430/andrea-magnorsky)
+* Residuality: Real World Comparative Case Studies  [Slides & Resources]({% post_url 2026-05-22-residuality-case-study-talk %})  - [Conference site](https://yowcon.com/brisbane-2026/speakers/4430/andrea-magnorsky)
 * The Making of a Decision [Slides & Resources]({% post_url 2025-09-01-making-of-a-decision %}) - [Conference site](https://yowcon.com/brisbane-2026/speakers/4430/andrea-magnorsky)
 * YOW! Conversations: Domain-Driven Design in the age of AI  - [Conference site](https://yowcon.com/brisbane-2026/speakers/4430/andrea-magnorsky)
 
